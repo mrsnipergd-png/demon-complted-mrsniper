@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Completion MRSniper</title>
+<style>
+body { font-family: Arial; background:#111; color:white; margin:0; }
+.nav { background:#222; padding:10px; display:flex; gap:20px; }
+.nav button { background:#444; border:none; color:white; padding:10px; cursor:pointer; border-radius:5px; }
+.nav button:hover { background:#666; }
+.page { display:none; padding:20px; }
+.card {
+    background:#222; padding:15px; margin:15px 0; border-radius:10px;
+}
+.card a { color:cyan; }
+</style>
+</head>
+<body>
+
+<div class="nav">
+    <button onclick="showPage('main')">🔹 Demon Completions</button>
+    <button onclick="showPage('future')">🔸 Future Demon Beat</button>
+</div>
+
+<!-- PAGE COMPLETIONS -->
+<div id="main" class="page" style="display:block;">
+<h1>Completion MRSniper</h1>
+
+<div class="card">
+  <h2>Top 1 – Fish Fish Godmode</h2>
+  <p>Extreme Demon</p>
+  <a href="https://www.youtube.com/watch?v=b_xfKtPjJt0" target="_blank">Voir la vidéo</a>
+</div>
+
+<div class="card">
+  <h2>Top 2 – Bichromatic</h2>
+  <p>Insane Demon</p>
+  <a href="https://www.youtube.com/watch?v=OR-LjhmsZK4&t=4s" target="_blank">Voir la vidéo</a>
+</div>
+
+<div class="card">
+  <h2>Top 3 – Shitty Tidal Wave</h2>
+  <p>Hard Demon</p>
+  <p>No rec</p>
+</div>
+
+<div class="card">
+  <h2>Top 4 – Glass Eyes</h2>
+  <p>Hard Demon</p>
+  <a href="https://www.youtube.com/watch?v=PO40kPdua2k" target="_blank">Voir la vidéo</a>
+</div>
+
+<div class="card">
+  <h2>Top 5 – Crazy</h2>
+  <p>Hard Demon</p>
+  <a href="https://www.youtube.com/watch?v=-HR3iXD3Q0Y" target="_blank">Voir la vidéo</a>
+</div>
+
+<div class="card">
+  <h2>Top 6 – Nine Circles</h2>
+  <p>Hard Demon</p>
+  <p>No rec</p>
+</div>
+
+<div class="card">
+  <h2>Top 7 – Shiver</h2>
+  <p>Easy Demon</p>
+  <p>No rec</p>
+</div>
+
+</div>
+
+<!-- PAGE FUTURE DEMON BEAT -->
+<div id="future" class="page">
+<h1>Future Demon Beat</h1>
+
+<div class="card">
+  <h2>Top 1 – Low Tide</h2>
+  <p>Progress : 11-35</p>
+  <a href="https://youtu.be/ZKH6XQh00y8" target="_blank">Voir la vidéo</a>
+</div>
+
+</div>
+
+<script>
+function showPage(page){
+    document.getElementById("main").style.display = "none";
+    document.getElementById("future").style.display = "none";
+    document.getElementById(page).style.display = "block";
+}
+</script>
+
+</body>
+</html>
